@@ -1,0 +1,82 @@
+[server]
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
+
+# Indigo accent with a dark navy sidebar. Light and dark mode both work (Settings > Theme).
+[theme]
+showWidgetBorder = true
+showSidebarBorder = false
+baseRadius = "10px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.85rem"
+baseFontSize = 14
+headingFontSizes = ["30px", "24px", "20px", "17px", "15px", "14px"]
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#EEF2FF"
+textColor = "#0F172A"
+linkColor = "#4338CA"
+borderColor = "#E2E8F0"
+codeTextColor = "#1E1B4B"
+grayColor = "#64748B"
+blueColor = "#2563EB"
+greenColor = "#16A34A"
+redColor = "#DC2626"
+yellowColor = "#CA8A04"
+orangeColor = "#EA580C"
+violetColor = "#7C3AED"
+chartCategoricalColors = ["#4F46E5", "#0EA5E9", "#F59E0B", "#10B981", "#EC4899", "#64748B"]
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+
+[theme.dark]
+primaryColor = "#818CF8"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111827"
+codeBackgroundColor = "#1E1B4B"
+textColor = "#F1F5F9"
+linkColor = "#A5B4FC"
+borderColor = "#1F2937"
+codeTextColor = "#E0E7FF"
+grayColor = "#94A3B8"
+blueColor = "#60A5FA"
+greenColor = "#4ADE80"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+violetColor = "#A78BFA"
+chartCategoricalColors = ["#818CF8", "#38BDF8", "#FBBF24", "#34D399", "#F472B6", "#94A3B8"]
+dataframeBorderColor = "#1F2937"
+dataframeHeaderBackgroundColor = "#111827"
+dataframeHeaderTextColor = "#F1F5F9"
+
+[theme.light.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+codeBackgroundColor = "#1E293B"
+textColor = "#E2E8F0"
+borderColor = "#1E293B"
+primaryColor = "#818CF8"
+linkColor = "#C7D2FE"
+dataframeHeaderBackgroundColor = "#1E293B"
+dataframeBorderColor = "#334155"
+
+[theme.dark.sidebar]
+backgroundColor = "#020617"
+secondaryBackgroundColor = "#0F172A"
+codeBackgroundColor = "#1E293B"
+textColor = "#E2E8F0"
+borderColor = "#1E293B"
+primaryColor = "#818CF8"
+linkColor = "#C7D2FE"
+dataframeHeaderBackgroundColor = "#0F172A"
+dataframeBorderColor = "#334155"

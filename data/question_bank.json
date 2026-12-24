@@ -1,0 +1,1818 @@
+[
+{
+"id": "py1",
+"skill": "Python",
+"level": "easy",
+"question": "What is the difference between a list and a tuple in Python?",
+"points": [
+{
+"point": "Lists are mutable, tuples are immutable",
+"keywords": [
+"mutable",
+"immutable",
+"cannot be changed",
+"can't change",
+"can be changed"
+]
+},
+{
+"point": "Tuples can be dictionary keys because they are hashable",
+"keywords": [
+"hashable",
+"dictionary key",
+"dict key"
+]
+},
+{
+"point": "Tuples are usually lighter/faster",
+"keywords": [
+"faster",
+"memory",
+"lighter"
+]
+}
+]
+},
+{
+"id": "py2",
+"skill": "Python",
+"level": "medium",
+"question": "What is a decorator in Python and where would you use one?",
+"points": [
+{
+"point": "A function that wraps another function",
+"keywords": [
+"wrap",
+"takes a function",
+"higher order",
+"higher-order"
+]
+},
+{
+"point": "Adds behaviour without changing the original code",
+"keywords": [
+"without changing",
+"without modifying",
+"extra behaviour",
+"extra behavior",
+"adds"
+]
+},
+{
+"point": "Used for logging, authentication, caching or timing",
+"keywords": [
+"logging",
+"auth",
+"cache",
+"caching",
+"timing",
+"timer"
+]
+}
+]
+},
+{
+"id": "java1",
+"skill": "Java",
+"level": "medium",
+"question": "How does garbage collection work in Java?",
+"points": [
+{
+"point": "JVM automatically frees unreachable objects",
+"keywords": [
+"unreachable",
+"no reference",
+"not referenced",
+"automatically"
+]
+},
+{
+"point": "Objects live on the heap",
+"keywords": [
+"heap"
+]
+},
+{
+"point": "Heap is split into young and old generations",
+"keywords": [
+"generation",
+"young",
+"eden"
+]
+}
+]
+},
+{
+"id": "cpp1",
+"skill": "C++",
+"level": "medium",
+"question": "What is a virtual function and why is a virtual destructor needed?",
+"points": [
+{
+"point": "Virtual functions give runtime polymorphism",
+"keywords": [
+"polymorphism",
+"runtime",
+"run time",
+"overrid"
+]
+},
+{
+"point": "Resolved through a vtable",
+"keywords": [
+"vtable",
+"virtual table",
+"vptr"
+]
+},
+{
+"point": "A virtual destructor ensures the derived destructor runs",
+"keywords": [
+"derived destructor",
+"memory leak",
+"base pointer",
+"derived class"
+]
+}
+]
+},
+{
+"id": "js1",
+"skill": "JavaScript",
+"level": "medium",
+"question": "Explain the JavaScript event loop.",
+"points": [
+{
+"point": "JavaScript runs on a single thread",
+"keywords": [
+"single thread",
+"single-thread",
+"one thread"
+]
+},
+{
+"point": "Async callbacks wait in a queue",
+"keywords": [
+"queue",
+"callback"
+]
+},
+{
+"point": "The loop runs queued work when the call stack is empty",
+"keywords": [
+"call stack",
+"stack is empty"
+]
+}
+]
+},
+{
+"id": "react1",
+"skill": "React",
+"level": "easy",
+"question": "What is the virtual DOM and why does React use it?",
+"points": [
+{
+"point": "An in-memory copy of the DOM",
+"keywords": [
+"memory",
+"copy",
+"representation"
+]
+},
+{
+"point": "React diffs the old and new trees",
+"keywords": [
+"diff",
+"compare",
+"reconcil"
+]
+},
+{
+"point": "Only changed parts are updated in the real DOM",
+"keywords": [
+"only",
+"changed",
+"minimal"
+]
+}
+]
+},
+{
+"id": "react2",
+"skill": "React",
+"level": "medium",
+"question": "What is the difference between state and props?",
+"points": [
+{
+"point": "Props are passed from parent to child",
+"keywords": [
+"parent",
+"passed"
+]
+},
+{
+"point": "State is owned and managed by the component",
+"keywords": [
+"own",
+"inside the component",
+"managed",
+"local"
+]
+},
+{
+"point": "Props are read-only; state changes cause a re-render",
+"keywords": [
+"read-only",
+"read only",
+"re-render",
+"rerender",
+"immutable"
+]
+}
+]
+},
+{
+"id": "node1",
+"skill": "Node.js",
+"level": "medium",
+"question": "How does Node.js handle many requests with a single thread?",
+"points": [
+{
+"point": "Non-blocking I/O",
+"keywords": [
+"non-blocking",
+"non blocking",
+"asynchronous",
+"async"
+]
+},
+{
+"point": "Event loop schedules callbacks",
+"keywords": [
+"event loop"
+]
+},
+{
+"point": "Heavy CPU work blocks it, so use worker threads or clusters",
+"keywords": [
+"worker",
+"cluster",
+"cpu"
+]
+}
+]
+},
+{
+"id": "exp1",
+"skill": "Express",
+"level": "easy",
+"question": "What is middleware in Express? Give an example.",
+"points": [
+{
+"point": "A function that runs between request and response",
+"keywords": [
+"between",
+"request and response",
+"req"
+]
+},
+{
+"point": "Calls next() to pass control on",
+"keywords": [
+"next"
+]
+},
+{
+"point": "Used for auth, logging or parsing",
+"keywords": [
+"auth",
+"log",
+"pars"
+]
+}
+]
+},
+{
+"id": "fast1",
+"skill": "FastAPI",
+"level": "medium",
+"question": "Why would you choose FastAPI over Flask?",
+"points": [
+{
+"point": "Built-in async support",
+"keywords": [
+"async"
+]
+},
+{
+"point": "Automatic validation using type hints and Pydantic",
+"keywords": [
+"pydantic",
+"validation",
+"type hint"
+]
+},
+{
+"point": "Automatic API docs",
+"keywords": [
+"docs",
+"swagger",
+"openapi",
+"documentation"
+]
+}
+]
+},
+{
+"id": "rest1",
+"skill": "REST APIs",
+"level": "easy",
+"question": "What is the difference between PUT, PATCH and POST?",
+"points": [
+{
+"point": "POST creates a resource",
+"keywords": [
+"create"
+]
+},
+{
+"point": "PUT replaces the full resource; PATCH updates part of it",
+"keywords": [
+"replace",
+"partial",
+"part of"
+]
+},
+{
+"point": "PUT is idempotent, POST is not",
+"keywords": [
+"idempotent"
+]
+}
+]
+},
+{
+"id": "rest2",
+"skill": "REST APIs",
+"level": "medium",
+"question": "How would you secure a REST API?",
+"points": [
+{
+"point": "Authentication such as JWT or OAuth",
+"keywords": [
+"jwt",
+"oauth",
+"authentication",
+"token"
+]
+},
+{
+"point": "HTTPS for data in transit",
+"keywords": [
+"https",
+"tls",
+"ssl"
+]
+},
+{
+"point": "Rate limiting and input validation",
+"keywords": [
+"rate limit",
+"validat",
+"sanitiz"
+]
+}
+]
+},
+{
+"id": "micro1",
+"skill": "Microservices",
+"level": "medium",
+"question": "When would you choose a monolith over microservices?",
+"points": [
+{
+"point": "Small team or early product",
+"keywords": [
+"small",
+"early",
+"startup",
+"simple"
+]
+},
+{
+"point": "Microservices add network and operations complexity",
+"keywords": [
+"network",
+"complex",
+"latency",
+"overhead"
+]
+},
+{
+"point": "Microservices allow independent scaling and deployment",
+"keywords": [
+"independent",
+"scal"
+]
+}
+]
+},
+{
+"id": "sql1",
+"skill": "SQL",
+"level": "easy",
+"question": "What is the difference between WHERE and HAVING?",
+"points": [
+{
+"point": "WHERE filters rows before grouping",
+"keywords": [
+"before",
+"rows"
+]
+},
+{
+"point": "HAVING filters groups after GROUP BY",
+"keywords": [
+"after",
+"group"
+]
+},
+{
+"point": "HAVING can use aggregate functions",
+"keywords": [
+"aggregate",
+"count",
+"sum"
+]
+}
+]
+},
+{
+"id": "sql2",
+"skill": "SQL",
+"level": "medium",
+"question": "What is an index, and when can it hurt performance?",
+"points": [
+{
+"point": "Speeds up lookups, usually with a B-tree",
+"keywords": [
+"b-tree",
+"b tree",
+"b+",
+"faster",
+"speed"
+]
+},
+{
+"point": "Slows inserts and updates",
+"keywords": [
+"insert",
+"update",
+"write"
+]
+},
+{
+"point": "Uses extra storage",
+"keywords": [
+"storage",
+"space",
+"memory"
+]
+}
+]
+},
+{
+"id": "mongo1",
+"skill": "MongoDB",
+"level": "medium",
+"question": "When would you embed documents and when would you reference them in MongoDB?",
+"points": [
+{
+"point": "Embed data that is read together",
+"keywords": [
+"together",
+"one query",
+"embed"
+]
+},
+{
+"point": "Reference large, shared or growing data",
+"keywords": [
+"large",
+"shared",
+"many-to-many",
+"grow",
+"duplicat"
+]
+},
+{
+"point": "A document is limited to 16 MB",
+"keywords": [
+"16"
+]
+}
+]
+},
+{
+"id": "dbms1",
+"skill": "DBMS",
+"level": "medium",
+"question": "Explain the ACID properties with an example.",
+"points": [
+{
+"point": "Atomicity: all or nothing",
+"keywords": [
+"all or nothing",
+"atomic"
+]
+},
+{
+"point": "Consistency and isolation between transactions",
+"keywords": [
+"consisten",
+"isolat"
+]
+},
+{
+"point": "Durability: committed data survives a crash",
+"keywords": [
+"durab",
+"crash",
+"permanent"
+]
+}
+]
+},
+{
+"id": "dock1",
+"skill": "Docker",
+"level": "easy",
+"question": "What is the difference between a Docker image and a container?",
+"points": [
+{
+"point": "An image is a read-only template",
+"keywords": [
+"template",
+"read-only",
+"read only",
+"blueprint"
+]
+},
+{
+"point": "A container is a running instance of an image",
+"keywords": [
+"running",
+"instance"
+]
+},
+{
+"point": "Many containers can run from one image",
+"keywords": [
+"many",
+"multiple",
+"several"
+]
+}
+]
+},
+{
+"id": "dock2",
+"skill": "Docker",
+"level": "medium",
+"question": "How would you reduce the size of a Docker image?",
+"points": [
+{
+"point": "Use a small base image such as slim or alpine",
+"keywords": [
+"slim",
+"alpine",
+"base image",
+"smaller base"
+]
+},
+{
+"point": "Use multi-stage builds",
+"keywords": [
+"multi-stage",
+"multistage",
+"multi stage"
+]
+},
+{
+"point": "Use .dockerignore and fewer layers",
+"keywords": [
+"dockerignore",
+"layer"
+]
+}
+]
+},
+{
+"id": "k8s1",
+"skill": "Kubernetes",
+"level": "medium",
+"question": "What is the difference between a Pod, a Deployment and a Service?",
+"points": [
+{
+"point": "A Pod is the smallest unit and runs containers",
+"keywords": [
+"smallest",
+"runs container",
+"one or more containers"
+]
+},
+{
+"point": "A Deployment manages replicas and updates",
+"keywords": [
+"replica",
+"rolling",
+"update"
+]
+},
+{
+"point": "A Service gives a stable network address",
+"keywords": [
+"network",
+"stable",
+"address",
+"expose",
+"load balanc"
+]
+}
+]
+},
+{
+"id": "cicd1",
+"skill": "CI/CD",
+"level": "easy",
+"question": "Explain a CI/CD pipeline you would set up for a web app.",
+"points": [
+{
+"point": "Every push triggers build and tests",
+"keywords": [
+"build",
+"test"
+]
+},
+{
+"point": "Successful builds are deployed automatically",
+"keywords": [
+"deploy"
+]
+},
+{
+"point": "Have a rollback plan or a staging step",
+"keywords": [
+"rollback",
+"roll back",
+"staging",
+"approval"
+]
+}
+]
+},
+{
+"id": "aws1",
+"skill": "AWS",
+"level": "easy",
+"question": "When would you use EC2, S3 and Lambda?",
+"points": [
+{
+"point": "EC2 for virtual servers you manage",
+"keywords": [
+"server",
+"virtual machine",
+"vm"
+]
+},
+{
+"point": "S3 for storing files/objects",
+"keywords": [
+"storage",
+"file",
+"object"
+]
+},
+{
+"point": "Lambda for short event-driven code without servers",
+"keywords": [
+"serverless",
+"event",
+"trigger"
+]
+}
+]
+},
+{
+"id": "aws2",
+"skill": "AWS",
+"level": "medium",
+"question": "How would you deploy a small web app on AWS securely?",
+"points": [
+{
+"point": "IAM roles with least privilege",
+"keywords": [
+"iam",
+"least privilege"
+]
+},
+{
+"point": "Database in a private subnet / security groups",
+"keywords": [
+"private",
+"security group",
+"vpc"
+]
+},
+{
+"point": "HTTPS and secrets kept out of code",
+"keywords": [
+"https",
+"secret"
+]
+}
+]
+},
+{
+"id": "linux1",
+"skill": "Linux",
+"level": "easy",
+"question": "A Linux server is slow. Which commands would you run first?",
+"points": [
+{
+"point": "Check CPU and memory with top/htop/free",
+"keywords": [
+"top",
+"htop",
+"free"
+]
+},
+{
+"point": "Check disk with df/du",
+"keywords": [
+"df",
+"du",
+"disk"
+]
+},
+{
+"point": "Check logs",
+"keywords": [
+"log",
+"journalctl"
+]
+}
+]
+},
+{
+"id": "git1",
+"skill": "Git",
+"level": "easy",
+"question": "What is the difference between git merge and git rebase?",
+"points": [
+{
+"point": "Merge keeps both histories with a merge commit",
+"keywords": [
+"merge commit",
+"both histor",
+"preserve"
+]
+},
+{
+"point": "Rebase rewrites commits into a straight line",
+"keywords": [
+"rewrit",
+"linear",
+"straight"
+]
+},
+{
+"point": "Avoid rebasing shared branches",
+"keywords": [
+"shared",
+"public branch",
+"pushed"
+]
+}
+]
+},
+{
+"id": "ml1",
+"skill": "Machine Learning",
+"level": "easy",
+"question": "What is overfitting and how do you prevent it?",
+"points": [
+{
+"point": "Good on training data, poor on new data",
+"keywords": [
+"training data",
+"unseen",
+"new data",
+"generaliz",
+"generalis"
+]
+},
+{
+"point": "Use regularisation or a simpler model",
+"keywords": [
+"regulari",
+"simpler",
+"dropout",
+"prun"
+]
+},
+{
+"point": "Use cross-validation or more data",
+"keywords": [
+"cross-validation",
+"cross validation",
+"more data",
+"early stopping"
+]
+}
+]
+},
+{
+"id": "ml2",
+"skill": "Machine Learning",
+"level": "medium",
+"question": "Why can accuracy be misleading, and what would you use instead?",
+"points": [
+{
+"point": "Imbalanced classes make accuracy look high",
+"keywords": [
+"imbalanc",
+"majority"
+]
+},
+{
+"point": "Use precision, recall or F1",
+"keywords": [
+"precision",
+"recall",
+"f1"
+]
+},
+{
+"point": "Choose based on the cost of each kind of error",
+"keywords": [
+"false positive",
+"false negative",
+"cost"
+]
+}
+]
+},
+{
+"id": "dl1",
+"skill": "Deep Learning",
+"level": "medium",
+"question": "What is the vanishing gradient problem?",
+"points": [
+{
+"point": "Gradients shrink through many layers",
+"keywords": [
+"shrink",
+"small",
+"close to zero"
+]
+},
+{
+"point": "Early layers stop learning",
+"keywords": [
+"early layers",
+"stop learning",
+"slow"
+]
+},
+{
+"point": "Fixes: ReLU, batch norm, residual connections",
+"keywords": [
+"relu",
+"batch norm",
+"residual",
+"skip connection",
+"lstm"
+]
+}
+]
+},
+{
+"id": "nlp1",
+"skill": "NLP",
+"level": "medium",
+"question": "How do word embeddings differ from bag-of-words?",
+"points": [
+{
+"point": "Embeddings are dense, bag-of-words is sparse",
+"keywords": [
+"dense",
+"sparse"
+]
+},
+{
+"point": "Embeddings capture meaning and similarity",
+"keywords": [
+"meaning",
+"semantic",
+"similar"
+]
+},
+{
+"point": "Contextual models give different vectors by context",
+"keywords": [
+"context",
+"bert"
+]
+}
+]
+},
+{
+"id": "cv1",
+"skill": "Computer Vision",
+"level": "medium",
+"question": "Why are CNNs better than fully connected networks for images?",
+"points": [
+{
+"point": "Shared weights mean fewer parameters",
+"keywords": [
+"shared",
+"fewer parameters",
+"weight sharing"
+]
+},
+{
+"point": "Filters detect local patterns",
+"keywords": [
+"filter",
+"kernel",
+"local",
+"edge"
+]
+},
+{
+"point": "Pooling gives some translation tolerance",
+"keywords": [
+"pooling",
+"translation"
+]
+}
+]
+},
+{
+"id": "llm1",
+"skill": "LLMs",
+"level": "medium",
+"question": "Why do LLMs hallucinate and how can you reduce it?",
+"points": [
+{
+"point": "They predict likely text, not verified facts",
+"keywords": [
+"predict",
+"likely",
+"probab",
+"next token",
+"next word"
+]
+},
+{
+"point": "Ground answers with retrieval (RAG)",
+"keywords": [
+"rag",
+"retriev",
+"ground"
+]
+},
+{
+"point": "Verify, cite sources or evaluate outputs",
+"keywords": [
+"verif",
+"cite",
+"citation",
+"evaluat",
+"source"
+]
+}
+]
+},
+{
+"id": "rag1",
+"skill": "RAG",
+"level": "medium",
+"question": "Explain a RAG pipeline from document upload to final answer.",
+"points": [
+{
+"point": "Split into chunks and embed them",
+"keywords": [
+"chunk",
+"embed"
+]
+},
+{
+"point": "Store in and search a vector database",
+"keywords": [
+"vector",
+"similarity",
+"top k",
+"top-k"
+]
+},
+{
+"point": "Pass retrieved text to the LLM as context",
+"keywords": [
+"context",
+"prompt"
+]
+}
+]
+},
+{
+"id": "rag2",
+"skill": "RAG",
+"level": "hard",
+"question": "Your RAG system gives wrong answers. How do you find out whether retrieval or generation is at fault?",
+"points": [
+{
+"point": "Check whether the right chunk was retrieved",
+"keywords": [
+"right chunk",
+"correct chunk",
+"retrieved",
+"recall"
+]
+},
+{
+"point": "Test generation with the correct context supplied",
+"keywords": [
+"correct context",
+"faithful",
+"ground"
+]
+},
+{
+"point": "Fix with chunking, hybrid search or reranking",
+"keywords": [
+"chunk size",
+"chunking",
+"hybrid",
+"rerank"
+]
+}
+]
+},
+{
+"id": "vec1",
+"skill": "Vector Databases",
+"level": "medium",
+"question": "Why use a vector database instead of a normal SQL search?",
+"points": [
+{
+"point": "Searches by meaning, not exact words",
+"keywords": [
+"meaning",
+"semantic",
+"similar"
+]
+},
+{
+"point": "Approximate nearest neighbour indexes such as HNSW",
+"keywords": [
+"nearest",
+"hnsw",
+"ann"
+]
+},
+{
+"point": "Keyword search is still better for exact terms",
+"keywords": [
+"exact",
+"keyword",
+"hybrid"
+]
+}
+]
+},
+{
+"id": "lang1",
+"skill": "LangChain/LangGraph",
+"level": "medium",
+"question": "When is a graph workflow better than one big prompt?",
+"points": [
+{
+"point": "Steps can be tested separately",
+"keywords": [
+"test",
+"separate",
+"debug"
+]
+},
+{
+"point": "Supports branches, loops and retries",
+"keywords": [
+"branch",
+"loop",
+"retry",
+"condition"
+]
+},
+{
+"point": "Shared state is passed between steps",
+"keywords": [
+"state"
+]
+}
+]
+},
+{
+"id": "dsa1",
+"skill": "Data Structures & Algorithms",
+"level": "easy",
+"question": "How does a hash table work and how are collisions handled?",
+"points": [
+{
+"point": "A hash function maps a key to an index",
+"keywords": [
+"hash function",
+"index",
+"bucket"
+]
+},
+{
+"point": "Average lookup is O(1)",
+"keywords": [
+"o(1)",
+"constant"
+]
+},
+{
+"point": "Collisions use chaining or open addressing",
+"keywords": [
+"chain",
+"open addressing",
+"probing"
+]
+}
+]
+},
+{
+"id": "dsa2",
+"skill": "Data Structures & Algorithms",
+"level": "medium",
+"question": "When would you use BFS instead of DFS?",
+"points": [
+{
+"point": "Shortest path in an unweighted graph",
+"keywords": [
+"shortest",
+"unweighted"
+]
+},
+{
+"point": "BFS uses a queue, DFS uses a stack or recursion",
+"keywords": [
+"queue",
+"stack",
+"recurs"
+]
+},
+{
+"point": "BFS can use more memory on wide graphs",
+"keywords": [
+"memory",
+"wide"
+]
+}
+]
+},
+{
+"id": "oop1",
+"skill": "OOP",
+"level": "easy",
+"question": "Explain the four pillars of OOP with one example each.",
+"points": [
+{
+"point": "Encapsulation and abstraction",
+"keywords": [
+"encapsulat",
+"abstract"
+]
+},
+{
+"point": "Inheritance",
+"keywords": [
+"inherit"
+]
+},
+{
+"point": "Polymorphism",
+"keywords": [
+"polymorph",
+"overrid",
+"overload"
+]
+}
+]
+},
+{
+"id": "os1",
+"skill": "Operating Systems",
+"level": "easy",
+"question": "What is the difference between a process and a thread?",
+"points": [
+{
+"point": "Processes have separate memory",
+"keywords": [
+"separate memory",
+"own memory",
+"isolated"
+]
+},
+{
+"point": "Threads share memory within a process",
+"keywords": [
+"share"
+]
+},
+{
+"point": "Threads are cheaper to create but need synchronisation",
+"keywords": [
+"cheaper",
+"lightweight",
+"synchron",
+"race"
+]
+}
+]
+},
+{
+"id": "net1",
+"skill": "Computer Networks",
+"level": "easy",
+"question": "What is the difference between TCP and UDP?",
+"points": [
+{
+"point": "TCP is connection-based and reliable",
+"keywords": [
+"reliable",
+"connection",
+"handshake"
+]
+},
+{
+"point": "UDP is faster with no delivery guarantee",
+"keywords": [
+"faster",
+"no guarantee",
+"unreliable",
+"connectionless"
+]
+},
+{
+"point": "Examples: web uses TCP, live video often uses UDP",
+"keywords": [
+"video",
+"web",
+"http",
+"gaming",
+"dns"
+]
+}
+]
+},
+{
+"id": "sys1",
+"skill": "System Design",
+"level": "medium",
+"question": "How would you design a URL shortener?",
+"points": [
+{
+"point": "Generate a unique short key",
+"keywords": [
+"unique",
+"base62",
+"hash",
+"short key"
+]
+},
+{
+"point": "Store the mapping in a database",
+"keywords": [
+"database",
+"mapping",
+"store"
+]
+},
+{
+"point": "Cache popular links and scale reads",
+"keywords": [
+"cache",
+"redis",
+"replica",
+"scal"
+]
+}
+]
+},
+{
+"id": "test1",
+"skill": "Testing",
+"level": "easy",
+"question": "What is the difference between unit, integration and system testing?",
+"points": [
+{
+"point": "Unit tests check one small piece alone",
+"keywords": [
+"single",
+"one function",
+"small",
+"isolat",
+"individual"
+]
+},
+{
+"point": "Integration tests check parts working together",
+"keywords": [
+"together",
+"between"
+]
+},
+{
+"point": "System tests check the whole application",
+"keywords": [
+"whole",
+"entire",
+"end to end",
+"end-to-end",
+"complete"
+]
+}
+]
+},
+{
+"id": "test2",
+"skill": "Testing",
+"level": "medium",
+"question": "Write boundary test cases for an age field that accepts 18 to 60.",
+"points": [
+{
+"point": "Just below and at the lower limit: 17, 18",
+"keywords": [
+"17"
+]
+},
+{
+"point": "At and just above the upper limit: 60, 61",
+"keywords": [
+"61"
+]
+},
+{
+"point": "Invalid input such as empty, letters or negatives",
+"keywords": [
+"empty",
+"letter",
+"negative",
+"invalid",
+"null"
+]
+}
+]
+},
+{
+"id": "agile1",
+"skill": "Agile",
+"level": "easy",
+"question": "What happens in a sprint?",
+"points": [
+{
+"point": "Plan a small set of work",
+"keywords": [
+"plan"
+]
+},
+{
+"point": "Daily stand-ups during 1-4 weeks of work",
+"keywords": [
+"stand-up",
+"standup",
+"daily",
+"week"
+]
+},
+{
+"point": "End with review and retrospective",
+"keywords": [
+"review",
+"retrospective",
+"demo"
+]
+}
+]
+},
+{
+"id": "oop2",
+"skill": "OOP",
+"level": "medium",
+"question": "What is the difference between method overloading and method overriding?",
+"points": [
+{
+"point": "Overloading: same name, different parameters, in one class",
+"keywords": [
+"different parameter",
+"different argument",
+"same class",
+"compile"
+]
+},
+{
+"point": "Overriding: a subclass redefines a parent method with the same signature",
+"keywords": [
+"subclass",
+"child class",
+"same signature",
+"parent"
+]
+},
+{
+"point": "Overloading is resolved at compile time, overriding at run time",
+"keywords": [
+"compile time",
+"run time",
+"runtime",
+"dynamic"
+]
+}
+]
+},
+{
+"id": "oop3",
+"skill": "OOP",
+"level": "medium",
+"question": "What is the difference between an abstract class and an interface?",
+"points": [
+{
+"point": "An abstract class can have state and implemented methods",
+"keywords": [
+"state",
+"implement",
+"constructor",
+"field"
+]
+},
+{
+"point": "An interface defines a contract that classes implement",
+"keywords": [
+"contract",
+"implement"
+]
+},
+{
+"point": "A class can implement many interfaces but extend one class",
+"keywords": [
+"multiple",
+"many interface",
+"only one",
+"single inherit"
+]
+}
+]
+},
+{
+"id": "oop4",
+"skill": "OOP",
+"level": "easy",
+"question": "What is encapsulation and why is it useful?",
+"points": [
+{
+"point": "Bundling data with the methods that use it",
+"keywords": [
+"bundl",
+"data and method",
+"together"
+]
+},
+{
+"point": "Hiding internal state using private fields and getters or setters",
+"keywords": [
+"private",
+"hid",
+"getter",
+"setter",
+"access modifier"
+]
+},
+{
+"point": "It protects data from invalid changes and makes code easier to change",
+"keywords": [
+"protect",
+"invalid",
+"maintain",
+"change"
+]
+}
+]
+},
+{
+"id": "dbms2",
+"skill": "DBMS",
+"level": "medium",
+"question": "What is normalisation? Explain 1NF, 2NF and 3NF briefly.",
+"points": [
+{
+"point": "Normalisation removes redundancy and update anomalies",
+"keywords": [
+"redundan",
+"anomal",
+"duplicate"
+]
+},
+{
+"point": "1NF: atomic values, no repeating groups",
+"keywords": [
+"atomic",
+"repeating"
+]
+},
+{
+"point": "2NF and 3NF remove partial and transitive dependencies",
+"keywords": [
+"partial",
+"transitive",
+"dependen"
+]
+}
+]
+},
+{
+"id": "dbms3",
+"skill": "DBMS",
+"level": "easy",
+"question": "What is the difference between a primary key and a foreign key?",
+"points": [
+{
+"point": "A primary key uniquely identifies each row and cannot be null",
+"keywords": [
+"unique",
+"uniquely",
+"not null",
+"null"
+]
+},
+{
+"point": "A foreign key refers to the primary key of another table",
+"keywords": [
+"refer",
+"another table",
+"other table"
+]
+},
+{
+"point": "Foreign keys keep relationships between tables valid",
+"keywords": [
+"referential",
+"integrity",
+"relationship"
+]
+}
+]
+},
+{
+"id": "dbms4",
+"skill": "DBMS",
+"level": "medium",
+"question": "What is an index and when can it slow things down?",
+"points": [
+{
+"point": "An index speeds up lookups, like a book's index, often a B-tree",
+"keywords": [
+"b-tree",
+"btree",
+"faster",
+"speed",
+"lookup"
+]
+},
+{
+"point": "It costs extra storage",
+"keywords": [
+"storage",
+"space",
+"memory"
+]
+},
+{
+"point": "It slows down inserts and updates because the index must change too",
+"keywords": [
+"insert",
+"update",
+"write"
+]
+}
+]
+},
+{
+"id": "os2",
+"skill": "Operating Systems",
+"level": "medium",
+"question": "What is the difference between a process and a thread?",
+"points": [
+{
+"point": "A process has its own memory space",
+"keywords": [
+"own memory",
+"separate memory",
+"address space"
+]
+},
+{
+"point": "Threads of one process share memory",
+"keywords": [
+"share",
+"shared memory",
+"same memory"
+]
+},
+{
+"point": "Threads are lighter to create and switch, but need synchronisation",
+"keywords": [
+"lighter",
+"lightweight",
+"context switch",
+"synchron",
+"lock"
+]
+}
+]
+},
+{
+"id": "os3",
+"skill": "Operating Systems",
+"level": "medium",
+"question": "What is a deadlock and what conditions cause it?",
+"points": [
+{
+"point": "Processes wait forever for resources held by each other",
+"keywords": [
+"wait",
+"forever",
+"each other",
+"circular"
+]
+},
+{
+"point": "Four conditions: mutual exclusion, hold and wait, no preemption, circular wait",
+"keywords": [
+"mutual exclusion",
+"hold and wait",
+"preempt",
+"circular wait"
+]
+},
+{
+"point": "Prevent it by breaking a condition, such as ordering locks",
+"keywords": [
+"order",
+"prevent",
+"avoid",
+"banker"
+]
+}
+]
+},
+{
+"id": "os4",
+"skill": "Operating Systems",
+"level": "medium",
+"question": "What is virtual memory and what is paging?",
+"points": [
+{
+"point": "Virtual memory gives each process its own large address space",
+"keywords": [
+"address space",
+"illusion",
+"larger than"
+]
+},
+{
+"point": "Paging splits memory into fixed-size pages mapped by a page table",
+"keywords": [
+"page table",
+"fixed size",
+"fixed-size",
+"frame"
+]
+},
+{
+"point": "A page fault loads a missing page from disk",
+"keywords": [
+"page fault",
+"disk",
+"swap"
+]
+}
+]
+},
+{
+"id": "cn2",
+"skill": "Computer Networks",
+"level": "easy",
+"question": "What is the difference between TCP and UDP?",
+"points": [
+{
+"point": "TCP is connection-oriented and reliable, with ordering and retransmission",
+"keywords": [
+"connection",
+"reliable",
+"order",
+"retransmi",
+"handshake"
+]
+},
+{
+"point": "UDP is connectionless and faster, with no delivery guarantee",
+"keywords": [
+"connectionless",
+"no guarantee",
+"faster",
+"unreliable"
+]
+},
+{
+"point": "Examples: TCP for web and email, UDP for video calls, games and DNS",
+"keywords": [
+"video",
+"stream",
+"game",
+"dns",
+"http"
+]
+}
+]
+},
+{
+"id": "cn3",
+"skill": "Computer Networks",
+"level": "medium",
+"question": "What happens when you type a URL into a browser and press Enter?",
+"points": [
+{
+"point": "DNS resolves the domain name to an IP address",
+"keywords": [
+"dns",
+"ip address",
+"resolve"
+]
+},
+{
+"point": "A TCP connection and TLS handshake are made",
+"keywords": [
+"tcp",
+"tls",
+"handshake",
+"ssl"
+]
+},
+{
+"point": "The browser sends an HTTP request and renders the response",
+"keywords": [
+"http",
+"request",
+"render",
+"response"
+]
+}
+]
+},
+{
+"id": "cn4",
+"skill": "Computer Networks",
+"level": "easy",
+"question": "What is the difference between HTTP and HTTPS?",
+"points": [
+{
+"point": "HTTPS is HTTP over TLS, so traffic is encrypted",
+"keywords": [
+"tls",
+"ssl",
+"encrypt"
+]
+},
+{
+"point": "Certificates prove the server's identity",
+"keywords": [
+"certificate",
+"identity",
+"authentic"
+]
+},
+{
+"point": "HTTPS uses port 443, HTTP uses port 80",
+"keywords": [
+"443",
+"port"
+]
+}
+]
+}
+]

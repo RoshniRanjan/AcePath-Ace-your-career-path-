@@ -1,0 +1,17 @@
+ASHA VERMA (sample resume, not a real person)
+M.Tech Computer Science
+
+SKILLS
+Python, JavaScript, MySQL, Git, Postman
+
+EXPERIENCE
+Backend Intern, Example Bank Project
+- Worked on APIs in Express for user login
+- Helped the team connect the frontend and backend
+
+PROJECTS
+Land Records Portal
+- Built a web app with React, Node.js and MongoDB for tracking land plots
+- Responsible for testing all endpoints
+Sarcasm Detector
+- Trained a text classification model in PyTorch on 20,000 headlines

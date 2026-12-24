@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+httpx
+pymupdf
+python-docx
+scikit-learn
+chromadb
+fastembed
+langgraph
+streamlit>=1.50
+pytest

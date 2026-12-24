@@ -1,0 +1,10 @@
+[
+{"id":"t1","tip":"Start each bullet with a strong action verb such as Built, Designed, Automated or Tested instead of 'worked on' or 'responsible for'."},
+{"id":"t2","tip":"Add a real number: users, response time, accuracy, dataset size or hours saved. Only use numbers you can prove."},
+{"id":"t3","tip":"Name the exact technology you used so that both recruiters and screening software can find it."},
+{"id":"t4","tip":"For team projects, say what you did yourself, for example 'Built the login API in a team of four'."},
+{"id":"t5","tip":"For machine learning work, state the metric, the baseline and the dataset."},
+{"id":"t6","tip":"For backend or API work, mention how many endpoints, how they were tested and what they were used for."},
+{"id":"t7","tip":"Close a skill gap with a small public project instead of only listing a course."},
+{"id":"t8","tip":"Keep each bullet to one or two lines: action, technology, result."}
+]

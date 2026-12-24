@@ -1,0 +1,14 @@
+[
+{"id":1,"resume":"Skills: Python, Flask, MySQL\nBuilt APIs in Express","jd":"Python, Docker, REST APIs and AWS required","jd_skills":["Python","Docker","REST APIs","AWS"],"missing":["Docker","AWS"]},
+{"id":2,"resume":"Interned at C-DAC Pune on AI/ML\nTrained CNN models in PyTorch","jd":"Need C, Machine Learning and Deep Learning","jd_skills":["C","Machine Learning","Deep Learning"],"missing":["C"]},
+{"id":3,"resume":"JavaScript developer with React and Node","jd":"Looking for Java and Spring Boot. SQL is a plus","jd_skills":["Java","Spring Boot","SQL"],"missing":["Java","SQL"],"note":"Node is a backend framework, so Spring Boot counts as similar"},
+{"id":4,"resume":"Deployed containerised apps on k8s\nSet up GitHub Actions","jd":"Kubernetes, Docker, CI/CD, Terraform","jd_skills":["Kubernetes","Docker","CI/CD","Terraform"],"missing":["Terraform"]},
+{"id":5,"resume":"Worked with Postgres and sklearn\nNo experience with AWS","jd":"SQL, Machine Learning, AWS","jd_skills":["SQL","Machine Learning","AWS"],"missing":["AWS"]},
+{"id":6,"resume":"Wrote test cases in Selenium and tracked bugs in Jira","jd":"Software testing, Agile, Postman, strong communication skills","jd_skills":["Testing","Agile","Postman","Communication"],"missing":["Postman","Communication"]},
+{"id":7,"resume":"Sarcasm detection with BERT\nPython, pandas","jd":"NLP engineer: Python, LLMs, RAG, vector databases","jd_skills":["NLP","Python","LLMs","RAG","Vector Databases"],"missing":["LLMs","RAG","Vector Databases"]},
+{"id":8,"resume":"Solved 400 LeetCode problems\nC++, Java","jd":"Strong DSA, C++ or Java, and OOP fundamentals","jd_skills":["Data Structures & Algorithms","C++","Java","OOP"],"missing":["OOP"]},
+{"id":9,"resume":"Built dashboards in Tableau, analysed sales with SQL","jd":"Excel at problem solving. Power BI and SQL needed","jd_skills":["Data Structures & Algorithms","Power BI/Tableau","SQL"],"missing":["Data Structures & Algorithms"],"note":"'Excel at' is a verb here, not the software"},
+{"id":10,"resume":"Backend in Golang with gRPC and Redis","jd":"Go, gRPC, Kafka, Redis","jd_skills":["Go","gRPC","Kafka","Redis"],"missing":["Kafka"],"note":"gRPC is outside the built-in list"},
+{"id":11,"resume":"Hosted a website on Azure. MERN stack projects","jd":"React, MongoDB, AWS, Git","jd_skills":["React","MongoDB","AWS","Git"],"missing":["Git"],"note":"MERN includes React and MongoDB; Azure is similar to AWS"},
+{"id":12,"resume":"Ubuntu user, shell scripting, socket programming in C","jd":"Linux, computer networks, C, operating systems","jd_skills":["Linux","Computer Networks","C","Operating Systems"],"missing":["Operating Systems"],"note":"Socket programming shows networking knowledge"}
+]

@@ -1,0 +1,13 @@
+Software Engineer Intern (sample job description)
+
+Requirements:
+- Strong Python and SQL skills
+- Experience building REST APIs with FastAPI
+- Hands-on with Docker and Git
+- Good understanding of Data Structures and Algorithms
+- Unit testing with pytest
+
+Good to have:
+- AWS
+- Machine Learning basics
+- Exposure to RAG or LLM applications
