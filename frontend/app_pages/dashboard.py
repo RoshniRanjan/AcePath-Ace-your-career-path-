@@ -8,7 +8,7 @@ resume = current_resume()
 st.caption("Your job search at a glance.")
 
 if not resume:
-    with st.card("Welcome to CareerPilot AI", icon=":material/rocket_launch:"):
+    with st.card("Welcome to AcePath", icon=":material/rocket_launch:"):
         st.markdown("Three steps to get started:\n"
                     "1. **Add your resume** to get a health score and an evidence check of every skill.\n"
                     "2. **Match it with a job post** from Naukri, LinkedIn or a company site.\n"

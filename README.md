@@ -1,4 +1,4 @@
-# CareerPilot AI
+# AcePath: Ace your career path
 
 A career intelligence agent for students and early-career job seekers. It reads your resume, checks
 that every skill has evidence behind it, matches you with real job posts, finds your skill gaps,

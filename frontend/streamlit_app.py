@@ -1,4 +1,4 @@
-"""CareerPilot AI web app. Start the backend first, then: streamlit run frontend/streamlit_app.py"""
+"""AcePath web app. Start the backend first, then: streamlit run frontend/streamlit_app.py"""
 from pathlib import Path
 
 import streamlit as st
@@ -7,7 +7,7 @@ from ui import PAGES, call
 
 ASSETS = Path(__file__).resolve().parent / "assets"
 
-st.set_page_config(page_title="CareerPilot AI", page_icon=str(ASSETS / "icon.svg"), layout="wide")
+st.set_page_config(page_title="AcePath", page_icon=str(ASSETS / "icon.svg"), layout="wide")
 st.logo(str(ASSETS / "logo.svg"), size="large", icon_image=str(ASSETS / "icon.svg"))
 
 

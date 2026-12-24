@@ -13,7 +13,7 @@ from .graph import analyse
 from .parser import ParseError, clean_lines, parse_file
 from .questions import score_answer
 
-app = FastAPI(title="CareerPilot AI")
+app = FastAPI(title="AcePath")
 MAX_JOBS = 5
 Status = Literal[tuple(db.STATUSES)]
 
